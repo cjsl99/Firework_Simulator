@@ -876,7 +876,7 @@ function fitShellPositionInBoundsH(position) {
 }
 
 function fitShellPositionInBoundsV(position) {
-	return position * 0.75;
+	return IS_MOBILE ? Math.min(1, position * 0.85) : position * 0.75;
 }
 
 function getRandomShellPositionH() {
