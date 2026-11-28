@@ -16,23 +16,11 @@
 
 ## 配置修改
 
-### 修改默认背景
+- 在 `js` → `script.js` 的第 81 行处可以修改文字烟花中的文字
 
-编辑 `js\app\config.js` 文件的第10行和第11行。
+- 在 `js` → `script.js` 的第 93 行处可以修改烟花的背景
 
-当 `mode` 为 `none` 时，不使用默认背景。
-
-当 `mode` 为 `image` 时，在 `value` 中填入图片路径或地址，例如 `./Image_Preview.png`。
-
-当 `mode` 为 `style` 时，在 `value` 中填入完整的 CSS 背景样式字符串，例如 `linear-gradient(#020024, #090979, #00d4ff)`。
-
-### 修改文字烟花内容
-
-编辑 `js\app\config.js` 文件的第7行。
-
-### 修改是否默认打开文字烟花
-
-编辑 `js\app\store.js` 文件的第78行，可选值为 `true` 或 `false`。
+- 在 `js` → `script.js` 的第 151 行处可以修改默认是否开启文字烟花
 
 ## 许可证
 
@@ -46,15 +34,12 @@
 
 - [haodong108/fireworks-2023](https://gitee.com/haodong108/fireworks-2023)
 
-## 恰饭
+## 最便宜的 VPN
 
-[Great-Firewall](https://nianbroken.github.io/Great-Firewall/) 好用的 VPN
+[https://nianbroken.github.io/Great-Firewall/](https://nianbroken.github.io/Great-Firewall/)
 
-[Ciii](https://ciii.klaio.top/) Codex 中转
-
-[Aizex](https://aizex.klaio.top/) ChatGPT 镜像站
-
-以上绝对都是性价比最高的。
+## 性价比最高的 ChatGPT 镜像站
+[Aizex 合租面板](https://aizex.klaio.top/)
 
 ## 其他
 
