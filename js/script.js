@@ -876,7 +876,7 @@ function fitShellPositionInBoundsH(position) {
 }
 
 function fitShellPositionInBoundsV(position) {
-	return IS_MOBILE ? Math.min(1, position * 0.85) : position * 0.75;
+	return IS_MOBILE ? Math.min(1, position * 0.95) : position * 0.75;
 }
 
 function getRandomShellPositionH() {
@@ -1882,9 +1882,9 @@ class Shell {
 		//与屏幕两侧保持外壳的距离。
 		const hpad = IS_MOBILE ? width * 0.2 : 60;
 		//与屏幕顶部的距离，以保持烟花爆裂。
-		const vpad = 50;
+		const vpad = IS_MOBILE ? 24 : 50;
 		//最小爆发高度，以舞台高度的百分比表示
-		const minHeightPercent = 0.45;
+		const minHeightPercent = IS_MOBILE ? 0.65 : 0.45;
 		//以像素为单位的最小突发高度
 		const minHeight = height - height * minHeightPercent;
 
